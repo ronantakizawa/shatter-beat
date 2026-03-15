@@ -1,0 +1,4 @@
+*.wav
+*.mp3
+*_FIXED.mid
+__pycache__/

@@ -1,0 +1,4126 @@
+{
+  "0": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 4,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.13673377807052145,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.2338269351557268,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "1": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 3,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.13489913400861095,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "2": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 3,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.21382110506946508,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "3": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 3,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.24358196083101719,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.15384690707269427,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.20945976800407268,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "4": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 7,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.14397674221106393,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.20568577543223854,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.24778322809911366,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "5": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 4,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.19535266663966003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.20052627615665403,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "6": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 7,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.12567079722971455,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.1404921740176417,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.22642778802847144,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "7": {
+    "section": "intro",
+    "events": [
+      {
+        "slice": 3,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.22075687011568215,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.23145514397090033,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.16882777788810982,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "8": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.3246627507693983,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.35613681341631503,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.3262741608522935,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.35845859902235405,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.3897822883602477,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.3399400505140397,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.3219320759157283,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.399753760649511,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "9": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.40720262936764645,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.36534094121737937,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.36096163754247346,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.3672149130350659,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.418994604170309,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.43545793643629643,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.3984659966799684,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.3626027706151957,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "10": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.45066192865065363,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.5121121380240097,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.4654114345099137,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.5096078377613618,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.4985779702234498,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.41364810219428194,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.4845721819360194,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.48067103690265744,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "11": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.5224470330408796,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.4954325189952543,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.5328461798579809,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.4799052173595877,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.5122265250669106,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.5141223706329207,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.564131592752108,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.5563352940378194,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "12": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.5513389050751091,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.5750586113050298,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.5428651880530131,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.616262783934482,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.6120518569836766,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.5548444791448632,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.5888949494866005,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.5858970211438171,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "13": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.5965339268549634,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.6575010800075151,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.6351879030119626,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.6591126478630558,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.6342853672195177,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.5813071896127944,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.6136656057004672,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.5831976742385832,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "14": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.7304098616264617,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.7253721877823184,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.7206665529361179,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.6682514125402661,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.6432925166494188,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.7253009599204041,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.7321949445297994,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.6460653452067879,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "15": {
+    "section": "build",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.7423490463316613,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.7006712518468383,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.769810216525723,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.7703334429306987,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.7065891464499762,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.741278237809873,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.7487303593494943,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.7202556628940058,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "16": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "17": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "18": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "19": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "20": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "21": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "22": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "23": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "24": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "25": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "26": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "27": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "28": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "29": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "30": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "31": {
+    "section": "drop1",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 5,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 2.5,
+        "dur": 0.25,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 4,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.8,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "32": {
+    "section": "break",
+    "events": []
+  },
+  "33": {
+    "section": "break",
+    "events": []
+  },
+  "34": {
+    "section": "break",
+    "events": [
+      {
+        "slice": 7,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.12990642809733852,
+        "reverse": true,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "35": {
+    "section": "break",
+    "events": []
+  },
+  "36": {
+    "section": "break",
+    "events": []
+  },
+  "37": {
+    "section": "break",
+    "events": []
+  },
+  "38": {
+    "section": "break",
+    "events": []
+  },
+  "39": {
+    "section": "break",
+    "events": []
+  },
+  "40": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "41": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "42": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "43": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "44": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "45": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "46": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "47": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "48": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "49": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "50": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "51": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "52": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "53": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "54": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "55": {
+    "section": "drop2",
+    "events": [
+      {
+        "slice": 1,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 0.5,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 0,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.25,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 4
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.85,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "56": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.55,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "57": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.515625,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "58": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.48125000000000007,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "59": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.446875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "60": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.41250000000000003,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "61": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.37812500000000004,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "62": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.34375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "63": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 3,
+        "beat": 0.5,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 1.0,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 4,
+        "beat": 1.5,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 1,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 7,
+        "beat": 2.5,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 6,
+        "beat": 3.0,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 5,
+        "beat": 3.5,
+        "dur": 0.5,
+        "vel": 0.309375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "64": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.15,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.15,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "65": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.13125,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.13125,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "66": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.11249999999999999,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.11249999999999999,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "67": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.09375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.09375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "68": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.075,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.075,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "69": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.056249999999999994,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.056249999999999994,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "70": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.0375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.0375,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  },
+  "71": {
+    "section": "outro",
+    "events": [
+      {
+        "slice": 0,
+        "beat": 0.0,
+        "dur": 0.5,
+        "vel": 0.01875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      },
+      {
+        "slice": 2,
+        "beat": 2.0,
+        "dur": 0.5,
+        "vel": 0.01875,
+        "reverse": false,
+        "pitch_st": 0,
+        "stutter": 0
+      }
+    ]
+  }
+}
